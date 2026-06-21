@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1f2e;
+  color: white;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #00b2a9;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+select,
+button {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: #00b2a9;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#answers {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.answer-btn {
+  background: #1d3557;
+  color: white;
+  text-align: left;
+  padding: 16px;
+}
+
+.answer-btn.correct {
+  background: #2e7d32;
+}
+
+.answer-btn.incorrect {
+  background: #c62828;
+}
+
+.score-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
